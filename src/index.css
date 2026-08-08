@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans Malayalam", "Anek Malayalam", "Google Sans", "Google Sans Flex", "Google Sans Text", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-malayalam: "Noto Sans Malayalam", "Anek Malayalam", "Google Sans Flex", sans-serif;
+}
+
+/* Global Google Noto Sans Malayalam & English Typography Family */
+@layer base {
+  html, body {
+    font-family: "Noto Sans Malayalam", "Anek Malayalam", "Google Sans", "Google Sans Flex", "Google Sans Text", "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-weight: 600;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  *,
+  ::before,
+  ::after {
+    --tw-border-opacity: 1;
+    font-family: "Noto Sans Malayalam", "Anek Malayalam", "Google Sans", "Google Sans Flex", "Google Sans Text", "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  p, span, div, h1, h2, h3, h4, h5, h6, a, button, label {
+    font-weight: 600;
+  }
+
+  /* Google Noto Sans Malayalam formatting for all input controls, textareas, selects */
+  input, textarea, select, [contenteditable="true"] {
+    font-family: "Google Sans Flex", "Google Sans Text", "Google Sans", "Noto Sans Malayalam", system-ui, sans-serif !important;
+    font-weight: 600;
+  }
+
+  /* Explicit Google Sans font for all Dashboard Labels */
+  label, .dashboard-label, .font-google-sans {
+    font-family: "Google Sans Flex", "Google Sans Text", "Google Sans", system-ui, sans-serif !important;
+    font-weight: 600;
+  }
+}
+
+.font-malayalam {
+  font-family: "Noto Sans Malayalam", "Anek Malayalam", "Google Sans Flex", sans-serif !important;
+}
+
+/* Global 10% Corner Radius Overrides for Dashboard UI */
+.rounded-3xl,
+.rounded-2xl,
+.rounded-xl,
+.rounded-lg,
+.rounded-md {
+  border-radius: 10px !important;
+}
+
+.rounded-sm,
+.rounded {
+  border-radius: 6px !important;
+}
+
+

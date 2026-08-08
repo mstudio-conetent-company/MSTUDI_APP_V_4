@@ -1,0 +1,6 @@
+{
+  "name": "FlickPulse Cinema & News Manager",
+  "description": "Modern Cinema, Movie Reviews, News & Story Manager Dashboard with article publisher, 10-star rating system, analytics, draft management, and AI content assistant",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
